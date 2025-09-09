@@ -1,0 +1,21 @@
+{
+  "name": "brocast-service",
+  "version": "1.0.0",
+  "main": "cli.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Harsha",
+  "license": "ISC",
+  "description": "A simple broadcast server with WebSockets",
+  "bin": {
+    "broadcast-server": "./cli.js"
+  },
+  
+  "dependencies": {
+    "commander": "^12.0.0",
+    "ws": "^8.18.0"
+  }
+}
